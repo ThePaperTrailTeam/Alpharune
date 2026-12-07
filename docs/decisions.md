@@ -24,7 +24,7 @@ Each entry gives the reason. The owner made these choices on 2026-10-18.
 ## The assets of Deltarune
 
 - **The repository is public and holds no file of Deltarune.** The
-  licence of the new code is CC BY-NC 4.0. The art, the sounds, the music, the text,
+  licence of the new code is GPL-3.0-or-later. The art, the sounds, the music, the text,
   and the code of Deltarune belong to Toby Fox.
 - **The app reads the files from the copy of the owner of the phone.**
   The owner copies the game files from a bought copy to
